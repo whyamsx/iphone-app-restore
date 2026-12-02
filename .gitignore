@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.swiftpm/
+.appreturn-*/
+*.app/
+*.dSYM/
+*.ipa
+*.zip
+*.tar.gz
+.env
+.env.*
+__pycache__/
